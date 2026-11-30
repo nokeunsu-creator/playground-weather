@@ -1,11 +1,9 @@
 {
-  "fetchedAt": "2026-11-30T03:26:08.420Z",
-  "kst": "2026-11-30T12:00",
+  "fetchedAt": "2026-11-30T15:21:22.431Z",
+  "kst": "2026-12-01T00:00",
   "mock": false,
   "count": 262,
-  "failed": 1,
-  "failedSamples": [
-    "43111 Cannot read properties of undefined (reading 'header')"
-  ],
+  "failed": 0,
+  "failedSamples": [],
   "aborted": false
 }
