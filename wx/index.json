@@ -1,9 +1,11 @@
 {
-  "fetchedAt": "2027-01-01T20:52:50.297Z",
-  "kst": "2027-01-02T05:00",
+  "fetchedAt": "2027-01-02T09:05:25.458Z",
+  "kst": "2027-01-02T18:00",
   "mock": false,
   "count": 262,
-  "failed": 0,
-  "failedSamples": [],
+  "failed": 1,
+  "failedSamples": [
+    "51190 getVilageFcst 01 APPLICATION_ERROR"
+  ],
   "aborted": false
 }
